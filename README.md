@@ -64,7 +64,7 @@ I enjoy working across the full development stack, exploring AI/LLM integrations
 - Implemented CRUD operations, user authentication and image uploads.
 - Integrated MongoDB, Express.js, Node.js, EJS and Cloudinary.
 
-🔗 [GitHub Repository](https://github.com/aayushcodesss/Stayzy)
+🔗 [GitHub Repository](https://github.com/aayushcodesss/Stayzy) | [Live Demo](stayzy-69aj.onrender.com)
 
 ---
 
